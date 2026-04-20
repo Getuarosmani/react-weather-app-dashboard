@@ -1,0 +1,11 @@
+.hourly-forcast{
+    min-width: 100px;
+    background-color: rgba(0, 0, 0, 0.426);
+    padding: 10px;
+    border-radius: 10px;
+    text-align: center;    
+}
+
+.time{
+    font-size: 12px;
+}
